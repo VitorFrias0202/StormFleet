@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.angular/
+.env
+.env.*
+!.env.example
+src/environments/environment.generated.ts
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+context/
+graphify-out/
+DataBase.sql

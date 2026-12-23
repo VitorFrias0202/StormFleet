@@ -1,0 +1,88 @@
+.app-layout {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  overflow: hidden;
+  background-color: var(--color-background, #f4f7f6);
+}
+
+.sidebar {
+  width: 260px;
+  background-color: var(--color-gray-900);
+  border-right: 1px solid var(--color-gray-800);
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  color: var(--color-white);
+
+  .sidebar-header {
+    padding: var(--space-4, 1.5rem);
+    border-bottom: 1px solid var(--color-gray-800);
+
+    h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      color: var(--color-white);
+      font-weight: 700;
+    }
+  }
+
+  .sidebar-nav {
+    flex-grow: 1;
+    padding: var(--space-3, 1rem) 0;
+    display: flex;
+    flex-direction: column;
+
+    a {
+      display: flex;
+      align-items: center;
+      padding: var(--space-3, 1rem) var(--space-4, 1.5rem);
+      color: var(--color-gray-300);
+      text-decoration: none;
+      font-weight: 500;
+      transition: background-color 0.2s, color 0.2s;
+
+      .icon {
+        margin-right: 0.75rem;
+        font-size: 1.25rem;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      &:hover {
+        background-color: var(--color-gray-800);
+        color: var(--color-white);
+      }
+
+      &.active {
+        background-color: var(--color-primary);
+        color: var(--color-white);
+        border-right: none;
+      }
+    }
+  }
+
+  .sidebar-footer {
+    padding: var(--space-4, 1.5rem);
+    border-top: 1px solid var(--color-border, #e0e0e0);
+
+    .btn {
+      width: 100%;
+    }
+  }
+}
+
+.main-content {
+  flex-grow: 1;
+  padding: var(--space-5, 2rem);
+  overflow-y: auto;
+  position: relative;
+}
+
+.route-wrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100%;
+  overflow: hidden;
+}
